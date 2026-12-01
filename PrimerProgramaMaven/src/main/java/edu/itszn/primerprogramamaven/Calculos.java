@@ -7,7 +7,7 @@ public class Calculos {
 
     /** 5.1 Regresa la sumatoria de los elementos. */
     public double sumatoria(double[] numeros) {
-        double suma = 1; // ERROR INTENCIONAL (practica U4_5, paso 21)
+        double suma = 0;
         for (double n : numeros) {
             suma += n;
         }
